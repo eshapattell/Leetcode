@@ -1,35 +1,24 @@
 class Solution {
 public:
-    bool isIsomorphic(string s, string t) {
-        unordered_map<char, char> mp1;
-        unordered_map<char, char> mp2;
-        
-        int m = s.length();
-        
-        for(int i = 0; i < m; i++) {
-            
-            char ch1 = s[i];
-            char ch2 = t[i];
-            
-            if(mp1.find(ch1) != mp1.end() && mp1[ch1] != ch2 || 
-               mp2.find(ch2) != mp2.end() && mp2[ch2] != ch1
-              ) {
-                return false;
-            }
-            
-            mp1[ch1] = ch2;
-            mp2[ch2] = ch1;
-        }
-        
-        return true;
-    }
     vector<string> findAndReplacePattern(vector<string>& words, string pattern) {
-        vector<string>ans;
-        for(auto &i : words){
-            if(isIsomorphic(i,pattern)){
-                ans.push_back(i);
+        vector<string> z;
+        for(int i=0;i<words.size();i++){
+            unordered_map<char,char> x;
+            unordered_map<char,int> y;
+            for(char i='a';i<='z';i++){
+                x[i]='.';
+            }
+            for(int j=0;j<words[i].size();j++){
+                if(x[pattern[j]]=='.'){
+                    if(y[words[i][j]]==1) break;
+                    x[pattern[j]]=words[i][j];
+                    y[words[i][j]]=1;
+                }
+                else if(x[pattern[j]]!=words[i][j]) break;
+                
+                if(j==words[i].size()-1) z.push_back(words[i]);
             }
         }
-        return ans;
+        return z;
     }
 };
