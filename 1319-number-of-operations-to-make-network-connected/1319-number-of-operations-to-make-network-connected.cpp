@@ -1,33 +1,65 @@
-class Solution {
-    void dfs(vector<int> adj[], vector<bool> &visited, int src)
-    {
-        visited[src] = true;
-        for(int i : adj[src]){
-            if(!visited[i]){
-                dfs(adj, visited, i);
-            }
-        }
-    }
+class DSU {
 public:
-    int makeConnected(int n, vector<vector<int>>& arr) {
-        int len = arr.size();
-        if(len<n-1) return -1;
-         vector<int> adj[n];
-        for(auto v : arr)
-        {
-            adj[v[0]].push_back(v[1]);
-            adj[v[1]].push_back(v[0]);
+    vector<int> parent, size;
+
+    DSU(int n) {
+        parent.resize(n);
+        size.resize(n, 1);
+
+        for (int i = 0; i < n; i++)
+            parent[i] = i;
+    }
+
+    int findUPar(int node) {
+        if (node == parent[node])
+            return node;
+
+        return parent[node] = findUPar(parent[node]);
+    }
+
+    void unionBySize(int u, int v) {
+        int pu = findUPar(u);
+        int pv = findUPar(v);
+
+        if (pu == pv) return;
+
+        if (size[pu] < size[pv]) {
+            parent[pu] = pv;
+            size[pv] += size[pu];
+        } else {
+            parent[pv] = pu;
+            size[pu] += size[pv];
         }
-        vector<bool> visited(n, false);
-        int ans = 0;
-        for(int i=0; i<n; i++)
-        if(!visited[i])
-        {
-            dfs(adj, visited, i);
-            ans++;
-        }
-        return ans - 1;
     }
 };
+//please UPVOTE::
+class Solution {
+public:
+    int makeConnected(int n, vector<vector<int>>& connections) {
 
+        if (connections.size() < n - 1)
+            return -1;
 
+        DSU ds(n);
+        int extra = 0;
+
+        for (auto &edge : connections) {
+            int u = edge[0];
+            int v = edge[1];
+
+            if (ds.findUPar(u) == ds.findUPar(v))
+                extra++;
+            else
+                ds.unionBySize(u, v);
+        }
+
+        int components = 0;
+
+        for (int i = 0; i < n; i++) {
+            if (ds.findUPar(i) == i)
+                components++;
+        }
+
+        return (extra >= components - 1) ? components - 1 : -1;
+    }
+};
