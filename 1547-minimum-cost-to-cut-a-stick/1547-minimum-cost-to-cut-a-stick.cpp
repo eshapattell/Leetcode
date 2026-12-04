@@ -1,25 +1,53 @@
 class Solution {
-public:
-    int dp[101][101];
-    int solve(int start_stick, int end_stick, vector<int>& cuts, int left, int right){
-        if(left > right) return 0;
-        
-        if(dp[left][right] != -1) return dp[left][right];
-        
-        int cost = 1e9;
-        
-        for(int i=left; i<=right; i++){
-            int left_cost = solve(start_stick, cuts[i], cuts, left, i-1);
-            int right_cost = solve(cuts[i], end_stick, cuts, i+1, right);
-            int curr_cost = (end_stick - start_stick) + left_cost + right_cost;
-            cost = min(cost,curr_cost);
+private:
+
+    int solve(vector<int>& cut, int i, int j, vector<vector<int>>& dp) {
+
+        // No cuts remaining
+        if (i > j) {
+            return 0;
         }
-        
-        return dp[left][right] = cost;
+
+        // Already calculated
+        if (dp[i][j] != -1) {
+            return dp[i][j];
+        }
+
+        int ans = INT_MAX;
+
+        // Try every cut as the last cut
+        for (int k = i; k <= j; k++) {
+
+            int temp =
+                solve(cut, i, k - 1, dp) +
+                solve(cut, k + 1, j, dp) +
+                (cut[j + 1] - cut[i - 1]);
+
+            ans = min(ans, temp);
+        }
+
+        return dp[i][j] = ans;
     }
+
+public:
     int minCost(int n, vector<int>& cuts) {
-        memset(dp,-1,sizeof(dp));
-        sort(cuts.begin(),cuts.end());
-        return solve(0, n, cuts, 0, cuts.size()-1);
+
+        // Add boundaries
+        cuts.push_back(0);
+        cuts.push_back(n);
+
+        // Sort all positions
+        sort(cuts.begin(), cuts.end());
+
+        int m = cuts.size();
+
+        // DP table
+        vector<vector<int>> dp(
+            m + 1,
+            vector<int>(m + 1, -1)
+        );
+
+        // Actual cuts are from index 1 to m-2
+        return solve(cuts, 1, m - 2, dp);
     }
 };
