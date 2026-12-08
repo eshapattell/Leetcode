@@ -25,7 +25,7 @@ public:
        m = grid.size();
        n = grid[0].size();
 
-       int ans = INT_MAX;
+       int ans = 1e9;
 
        vector<vector<int>> dp(m,vector<int>(n,INT_MAX));
 
