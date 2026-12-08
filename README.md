@@ -264,6 +264,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2586-count-the-number-of-vowel-strings-in-range](https://github.com/eshapattell/Leetcode/tree/master/2586-count-the-number-of-vowel-strings-in-range) |
 | [2594-minimum-time-to-repair-cars](https://github.com/eshapattell/Leetcode/tree/master/2594-minimum-time-to-repair-cars) |
 | [2658-maximum-number-of-fish-in-a-grid](https://github.com/eshapattell/Leetcode/tree/master/2658-maximum-number-of-fish-in-a-grid) |
+| [2662-minimum-cost-of-a-path-with-special-roads](https://github.com/eshapattell/Leetcode/tree/master/2662-minimum-cost-of-a-path-with-special-roads) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/eshapattell/Leetcode/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/eshapattell/Leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3483-unique-3-digit-even-numbers](https://github.com/eshapattell/Leetcode/tree/master/3483-unique-3-digit-even-numbers) |
@@ -633,6 +634,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1631-path-with-minimum-effort](https://github.com/eshapattell/Leetcode/tree/master/1631-path-with-minimum-effort) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/eshapattell/Leetcode/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2497-maximum-star-sum-of-a-graph](https://github.com/eshapattell/Leetcode/tree/master/2497-maximum-star-sum-of-a-graph) |
+| [2662-minimum-cost-of-a-path-with-special-roads](https://github.com/eshapattell/Leetcode/tree/master/2662-minimum-cost-of-a-path-with-special-roads) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -969,6 +971,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1971-find-if-path-exists-in-graph](https://github.com/eshapattell/Leetcode/tree/master/1971-find-if-path-exists-in-graph) |
 | [2368-reachable-nodes-with-restrictions](https://github.com/eshapattell/Leetcode/tree/master/2368-reachable-nodes-with-restrictions) |
 | [2497-maximum-star-sum-of-a-graph](https://github.com/eshapattell/Leetcode/tree/master/2497-maximum-star-sum-of-a-graph) |
+| [2662-minimum-cost-of-a-path-with-special-roads](https://github.com/eshapattell/Leetcode/tree/master/2662-minimum-cost-of-a-path-with-special-roads) |
 | [3241-time-taken-to-mark-all-nodes](https://github.com/eshapattell/Leetcode/tree/master/3241-time-taken-to-mark-all-nodes) |
 ## Directed Acyclic Graph
 |  |
@@ -984,6 +987,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0399-evaluate-division](https://github.com/eshapattell/Leetcode/tree/master/0399-evaluate-division) |
 | [0743-network-delay-time](https://github.com/eshapattell/Leetcode/tree/master/0743-network-delay-time) |
+| [2662-minimum-cost-of-a-path-with-special-roads](https://github.com/eshapattell/Leetcode/tree/master/2662-minimum-cost-of-a-path-with-special-roads) |
 ## Dijkstra's Algorithm
 |  |
 | ------- |
