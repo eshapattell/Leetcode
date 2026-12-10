@@ -147,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/eshapattell/Leetcode/tree/master/0231-power-of-two) |
 | [0338-counting-bits](https://github.com/eshapattell/Leetcode/tree/master/0338-counting-bits) |
 | [0491-non-decreasing-subsequences](https://github.com/eshapattell/Leetcode/tree/master/0491-non-decreasing-subsequences) |
+| [0638-shopping-offers](https://github.com/eshapattell/Leetcode/tree/master/0638-shopping-offers) |
 | [2002-maximum-product-of-the-length-of-two-palindromic-subsequences](https://github.com/eshapattell/Leetcode/tree/master/2002-maximum-product-of-the-length-of-two-palindromic-subsequences) |
 | [2401-longest-nice-subarray](https://github.com/eshapattell/Leetcode/tree/master/2401-longest-nice-subarray) |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/eshapattell/Leetcode/tree/master/2433-find-the-original-array-of-prefix-xor) |
@@ -193,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0523-continuous-subarray-sum](https://github.com/eshapattell/Leetcode/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/eshapattell/Leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0622-design-circular-queue](https://github.com/eshapattell/Leetcode/tree/master/0622-design-circular-queue) |
+| [0638-shopping-offers](https://github.com/eshapattell/Leetcode/tree/master/0638-shopping-offers) |
 | [0648-replace-words](https://github.com/eshapattell/Leetcode/tree/master/0648-replace-words) |
 | [0658-find-k-closest-elements](https://github.com/eshapattell/Leetcode/tree/master/0658-find-k-closest-elements) |
 | [0713-subarray-product-less-than-k](https://github.com/eshapattell/Leetcode/tree/master/0713-subarray-product-less-than-k) |
@@ -350,6 +352,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/eshapattell/Leetcode/tree/master/0509-fibonacci-number) |
 | [0516-longest-palindromic-subsequence](https://github.com/eshapattell/Leetcode/tree/master/0516-longest-palindromic-subsequence) |
 | [0518-coin-change-ii](https://github.com/eshapattell/Leetcode/tree/master/0518-coin-change-ii) |
+| [0638-shopping-offers](https://github.com/eshapattell/Leetcode/tree/master/0638-shopping-offers) |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/eshapattell/Leetcode/tree/master/0718-maximum-length-of-repeated-subarray) |
 | [0741-cherry-pickup](https://github.com/eshapattell/Leetcode/tree/master/0741-cherry-pickup) |
 | [0834-sum-of-distances-in-tree](https://github.com/eshapattell/Leetcode/tree/master/0834-sum-of-distances-in-tree) |
@@ -788,6 +791,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0126-word-ladder-ii](https://github.com/eshapattell/Leetcode/tree/master/0126-word-ladder-ii) |
 | [0131-palindrome-partitioning](https://github.com/eshapattell/Leetcode/tree/master/0131-palindrome-partitioning) |
 | [0491-non-decreasing-subsequences](https://github.com/eshapattell/Leetcode/tree/master/0491-non-decreasing-subsequences) |
+| [0638-shopping-offers](https://github.com/eshapattell/Leetcode/tree/master/0638-shopping-offers) |
 | [0797-all-paths-from-source-to-target](https://github.com/eshapattell/Leetcode/tree/master/0797-all-paths-from-source-to-target) |
 | [2002-maximum-product-of-the-length-of-two-palindromic-subsequences](https://github.com/eshapattell/Leetcode/tree/master/2002-maximum-product-of-the-length-of-two-palindromic-subsequences) |
 | [2767-partition-string-into-minimum-beautiful-substrings](https://github.com/eshapattell/Leetcode/tree/master/2767-partition-string-into-minimum-beautiful-substrings) |
@@ -1015,16 +1019,19 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0070-climbing-stairs](https://github.com/eshapattell/Leetcode/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/eshapattell/Leetcode/tree/master/0509-fibonacci-number) |
+| [0638-shopping-offers](https://github.com/eshapattell/Leetcode/tree/master/0638-shopping-offers) |
 ## Knapsack Problem
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/eshapattell/Leetcode/tree/master/0322-coin-change) |
 | [0518-coin-change-ii](https://github.com/eshapattell/Leetcode/tree/master/0518-coin-change-ii) |
+| [0638-shopping-offers](https://github.com/eshapattell/Leetcode/tree/master/0638-shopping-offers) |
 ## Complete Knapsack
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/eshapattell/Leetcode/tree/master/0322-coin-change) |
 | [0518-coin-change-ii](https://github.com/eshapattell/Leetcode/tree/master/0518-coin-change-ii) |
+| [0638-shopping-offers](https://github.com/eshapattell/Leetcode/tree/master/0638-shopping-offers) |
 ## Longest Increasing Subsequence
 |  |
 | ------- |
@@ -1036,6 +1043,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bitmask
 |  |
 | ------- |
+| [0638-shopping-offers](https://github.com/eshapattell/Leetcode/tree/master/0638-shopping-offers) |
 | [2002-maximum-product-of-the-length-of-two-palindromic-subsequences](https://github.com/eshapattell/Leetcode/tree/master/2002-maximum-product-of-the-length-of-two-palindromic-subsequences) |
 ## Biconnected Component
 |  |
