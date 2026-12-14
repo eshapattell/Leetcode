@@ -1,24 +1,17 @@
 class Solution {
 public:
     bool canConstruct(string ransomNote, string magazine) {
-        unordered_map<char, int> mp;
+        unordered_map<char, int> magaHash;
 
-        //iterate through the magazine and count characters
         for (char c : magazine) {
-            if (mp.find(c) == mp.end()) {
-                mp[c] = 1;
-            } else {
-                mp[c]++;
-            }
+            magaHash[c]++;
         }
 
-        //iterate through the ransom note and check character counts
         for (char c : ransomNote) {
-            if (mp.find(c) != mp.end() && mp[c] > 0) {
-                mp[c]--;
-            } else {
+            if (magaHash[c] <= 0) {
                 return false;
             }
+            magaHash[c]--;
         }
 
         return true;
