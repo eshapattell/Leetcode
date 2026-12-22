@@ -122,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0447-number-of-boomerangs](https://github.com/eshapattell/Leetcode/tree/master/0447-number-of-boomerangs) |
 | [0509-fibonacci-number](https://github.com/eshapattell/Leetcode/tree/master/0509-fibonacci-number) |
 | [0523-continuous-subarray-sum](https://github.com/eshapattell/Leetcode/tree/master/0523-continuous-subarray-sum) |
+| [0667-beautiful-arrangement-ii](https://github.com/eshapattell/Leetcode/tree/master/0667-beautiful-arrangement-ii) |
 | [0670-maximum-swap](https://github.com/eshapattell/Leetcode/tree/master/0670-maximum-swap) |
 | [0836-rectangle-overlap](https://github.com/eshapattell/Leetcode/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/eshapattell/Leetcode/tree/master/0877-stone-game) |
@@ -201,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0638-shopping-offers](https://github.com/eshapattell/Leetcode/tree/master/0638-shopping-offers) |
 | [0648-replace-words](https://github.com/eshapattell/Leetcode/tree/master/0648-replace-words) |
 | [0658-find-k-closest-elements](https://github.com/eshapattell/Leetcode/tree/master/0658-find-k-closest-elements) |
+| [0667-beautiful-arrangement-ii](https://github.com/eshapattell/Leetcode/tree/master/0667-beautiful-arrangement-ii) |
 | [0691-stickers-to-spell-word](https://github.com/eshapattell/Leetcode/tree/master/0691-stickers-to-spell-word) |
 | [0713-subarray-product-less-than-k](https://github.com/eshapattell/Leetcode/tree/master/0713-subarray-product-less-than-k) |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/eshapattell/Leetcode/tree/master/0718-maximum-length-of-repeated-subarray) |
